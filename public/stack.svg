@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <symbol id="java" viewBox="0 0 24 24" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 11h14v4q0 5-5 5H8q-5 0-5-5zM17 12h2a3 3 0 0 1-3 6M2 23h17M9 9C3 5 14 5 11 0m2 9q-3-2 3-5"/></symbol>
+  <symbol id="python" viewBox="0 0 24 24" fill="currentColor"><path id="snake" fill-rule="evenodd" d="M6 6V4Q6 1 12 1t6 3v4q0 3-3 3H9q-4 0-4 4v2H4q-3 0-3-5t3-5h8V6zm2-2a1.2 1.2 0 1 0 2.4 0A1.2 1.2 0 1 0 8 4"/><use xlink:href="#snake" transform="rotate(180 12 12)" fill="#ffdb79"/></symbol>
+  <symbol id="php" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="12" rx="12" ry="7.5"/><path fill="none" stroke="#151632" stroke-width="1.6" d="M4 17l1.5-7H7q4 0 1 4H5m5 1 2-8m-1 3h4l-1 5m1.5 2 1.5-7h2q3 0 0 4h-3"/></symbol>
+  <symbol id="spring-boot" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M6 2h12l6 10-6 10H6L0 12zm5 3v7h2V5zM9 7a6.3 6.3 0 1 0 6 0v2.5a4.4 4.4 0 1 1-6 0Z"/></symbol>
+  <symbol id="hibernate" viewBox="0 0 24 24" fill="currentColor"><path d="M1 12 7 2h10l-6 10zM13 12l5-8 5 8-5 8zM2 14h10l5 8H7z"/></symbol>
+  <symbol id="fastapi" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M1 12a11 11 0 1 0 22 0 11 11 0 1 0-22 0M14 3 5 13h6l-2 8 10-11h-7z"/></symbol>
+  <symbol id="postgresql" viewBox="0 0 24 24" fill="currentColor"><path stroke="currentColor" fill="none" stroke-width="1.65" stroke-linejoin="round" d="M10 15C7 17 6 22 3 15S0 0 9 3Q13 1 16 3C25 1 24 7 20 15l3 1q-2 3-6 2-1 6-5 4l-1-8Q4 5 12 4q6 0 6 9l-2 6M10 15l-3 3q2 2 4 0M9 9h2m5 0h2"/></symbol>
+  <symbol id="mongodb" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C11 4 5 7 6 13q1 6 5 8l1-12 1 12q5-3 5-9 0-5-6-12M11 21h2v3h-2z"/></symbol>
+  <symbol id="mysql" viewBox="0 0 24 24" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M22 21q-4-1-7-5l5 1Q14 2 5 3 0 0 2 5l4 4 3 6 1-4q5 1 10 6M6 6h1"/></symbol>
+  <symbol id="redis" viewBox="0 0 24 24" fill="currentColor"><path d="M0 7l12-5 12 5-12 5zm0 5 4-2 8 4 8-4 4 2-12 5zm0 5 4-2 8 4 8-4 4 2-12 5z"/></symbol>
+  <symbol id="docker" viewBox="0 0 24 24" fill="currentColor"><path d="M0 12h17q2 0 1-5 3 1 3 3h3q-1 3-5 3Q16 21 7 20q-7 0-7-8M1 8h3v3H1zm4 0h3v3H5zm4 0h3v3H9zm4 0h3v3h-3zM5 4h3v3H5zm4 0h3v3H9zm0-4h3v3H9z"/></symbol>
+  <symbol id="linux" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M7 6a5 5 0 1 1 10 0q0 5 4 11l-3 2Q17 10 12 10T6 19l-3-2Q7 11 7 6M9 6h2v2H9zm4 0h2v2h-2zM1 21l3-4 6 4-2 2zm22 0-3-4-6 4 2 2z"/></symbol>
+</svg>
